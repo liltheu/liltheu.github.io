@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ponte Spinning · Matheus Rocha</title>
+<meta name="description" content="Makes my simple spin bike show up as a smart trainer in MyWhoosh.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://liltheu.github.io/programs/ponte-spinning/">
+<meta property="og:title" content="Ponte Spinning · Matheus Rocha">
+<meta property="og:description" content="Makes my simple spin bike show up as a smart trainer in MyWhoosh.">
+<meta property="og:image" content="https://liltheu.github.io/assets/img/apps/ponte-1.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://liltheu.github.io/programs/ponte-spinning/">
+<link rel="icon" href="/assets/img/pixel-anim.gif">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header class="nav">
+  <a class="brand" href="/">Matheus Rocha</a>
+  <nav><a href="/games/">Games</a><a href="/programs/" class=on>Programs</a><a href="/art/">Illustrations</a><a href="/about/">About</a><a href="/about/#contact" class="nav-cta">Contact</a></nav>
+</header>
+<main>
+<article class="project">
+  <p class="crumb"><a href="/">Home</a> / <a href="/programs/">Programs</a> / Ponte Spinning</p>
+  <h1>Ponte Spinning</h1>
+  <p class="lead">Makes my simple spin bike show up as a smart trainer in MyWhoosh.<span class="muted"></span></p>
+  <ul class="tags big"><li>Python</li><li>Bluetooth LE</li><li>FTMS</li><li>Web UI</li></ul>
+  
+  <div class="p-media "><img src="/assets/img/apps/ponte-1.jpg" alt=""></div>
+  <div class="p-cols">
+    <div class="p-text">
+<p>I have a simple spin bike with just a cadence sensor (XOSS). Apps like MyWhoosh want a smart trainer that sends power in watts, so my bike couldn't be used there. This program is the bridge between the two.</p>
+<h3>How it works</h3>
+<ul>
+  <li>It connects to the XOSS sensor over Bluetooth and reads the cadence (rpm).</li>
+  <li>From the cadence, the resistance level I set on the bike and my weight, it estimates power, speed and calories.</li>
+  <li>Then the PC announces itself over Bluetooth as a smart trainer using the standard fitness machine profile, and MyWhoosh pairs with it like it's a real one.</li>
+</ul>
+<p>The dashboard shows everything live, and when I turn the resistance knob on the bike I just match the level on screen with the arrow keys.</p>
+</div>
+    <aside class="ai-box ai-box-built"><span class="ai ai-built">Built with AI</span><p>Built pairing with AI assistants to figure out the Bluetooth fitness machine protocol and the power estimation.</p></aside>
+  </div>
+  <nav class="p-next"><a href="/programs/">← All programs</a><a href="/programs/hq-cam/">Next: HQ Cam →</a></nav>
+</article>
+</main>
+<footer class="foot">© 2026 Matheus Rocha · <a href="https://www.linkedin.com/in/matheus-rocha-6361a6174/" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://github.com/liltheu" target="_blank" rel="noopener">GitHub</a></footer>
+<div class="player" id="player" aria-hidden="true">
+  <div class="player-box">
+    <div class="player-bar"><b>Bait</b><a id="player-full" href="#" target="_blank" rel="noopener">Open full screen ↗</a><button class="x" data-close aria-label="Close">×</button></div>
+    <div class="phone"><iframe id="player-frame" title="Game" allow="autoplay; fullscreen"></iframe></div>
+    <p class="player-hint">On your phone, open it full screen and add it to your home screen. It plays like an app.</p>
+  </div>
+</div>
+<script src="/main.js"></script>
+</body>
+</html>

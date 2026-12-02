@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Games · Matheus Rocha</title>
+<meta name="description" content="Playable worlds, expressive characters and experiments, mostly built in Unity.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://liltheu.github.io/games/">
+<meta property="og:title" content="Games · Matheus Rocha">
+<meta property="og:description" content="Playable worlds, expressive characters and experiments, mostly built in Unity.">
+<meta property="og:image" content="https://liltheu.github.io/assets/img/bait-poster.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://liltheu.github.io/games/">
+<link rel="icon" href="/assets/img/pixel-anim.gif">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header class="nav">
+  <a class="brand" href="/">Matheus Rocha</a>
+  <nav><a href="/games/" class=on>Games</a><a href="/programs/">Programs</a><a href="/art/">Illustrations</a><a href="/about/">About</a><a href="/about/#contact" class="nav-cta">Contact</a></nav>
+</header>
+<main>
+<section class="page-head">
+  <p class="crumb"><a href="/">Home</a> / Games</p>
+  <h1>Games</h1>
+  <p class="lead">Playable worlds, expressive characters and experiments, mostly built in Unity.</p>
+  <div class="chips" role="tablist">
+  <button data-filter="all" class="on">All</button><button data-filter="ai">With AI</button><button data-filter="classic">Classic</button>
+</div>
+</section>
+<section class="group" id="ai">
+  <div class="group-head"><h2>With AI</h2><div class="legends"><span class="legend"><span class="ai ai-built">Built with AI</span>AI-assisted development</span></div></div>
+  <div class="grid"><a class="card" href="/games/bait/" data-ai="built">
+  <div class="card-media tall"><img src="/assets/img/bait-poster.jpg" alt="" class="vertical"><span class="status">Playable</span></div>
+  <div class="card-body">
+    <div class="card-top"><h3>Bait</h3><span class="ai ai-built">Built with AI</span></div>
+    <p>A cozy fishing game for phones. You can play it right here.</p>
+    <ul class="tags"><li>HTML5 Canvas</li><li>JavaScript</li><li>Capacitor</li><li>Android</li></ul>
+  </div>
+</a><a class="card" href="/games/project-01/" data-ai="built">
+  <div class="card-media"><video data-src="/assets/video/projeto01-loop.mp4" poster="/assets/img/projeto01-poster.jpg" muted loop playsinline></video><span class="status">In development</span></div>
+  <div class="card-body">
+    <div class="card-top"><h3>Project 01</h3><span class="ai ai-built">Built with AI</span></div>
+    <p>My current game: third person co-op on floating islands, with combos, air slams, skate and BMX.</p>
+    <ul class="tags"><li>Unity 6</li><li>C#</li><li>URP</li><li>Cinemachine</li></ul>
+  </div>
+</a></div>
+</section><section class="group" id="classic">
+  <div class="group-head"><h2>Classic</h2><p>Made the traditional way, before I started bringing AI into my workflow.</p></div>
+  <div class="grid"><a class="card" href="/games/low-poly-2/" data-ai="none">
+  <div class="card-media"><video data-src="/assets/video/low-poly-coop.mp4" poster="/assets/img/poster-low-poly-coop.jpg" muted loop playsinline></video></div>
+  <div class="card-body">
+    <div class="card-top"><h3>Low Poly Project Game 2</h3></div>
+    <p>Low poly island adventure with a stylized ocean and exploration.</p>
+    <ul class="tags"><li>Unity</li><li>C#</li></ul>
+  </div>
+</a><a class="card" href="/games/player-customization/" data-ai="none">
+  <div class="card-media"><video data-src="/assets/video/player-customization.mp4" poster="/assets/img/poster-player-customization.jpg" muted loop playsinline></video></div>
+  <div class="card-body">
+    <div class="card-top"><h3>Customization Player Project</h3></div>
+    <p>Character customization with swappable outfits and colors. All sprites drawn by me.</p>
+    <ul class="tags"><li>Unity</li><li>C#</li><li>Pixel art</li></ul>
+  </div>
+</a><a class="card" href="/games/low-poly/" data-ai="none">
+  <div class="card-media"><video data-src="/assets/video/low-poly-game.mp4" poster="/assets/img/poster-low-poly-game.jpg" muted loop playsinline></video></div>
+  <div class="card-body">
+    <div class="card-top"><h3>Low Poly Project Game</h3></div>
+    <p>A night scene with a campfire, built as a speed challenge from a single reference.</p>
+    <ul class="tags"><li>Unity</li><li>C#</li></ul>
+  </div>
+</a><a class="card" href="/games/2-5d/" data-ai="none">
+  <div class="card-media"><video data-src="/assets/video/2-5d-game.mp4" poster="/assets/img/poster-2-5d-game.jpg" muted loop playsinline></video></div>
+  <div class="card-body">
+    <div class="card-top"><h3>2.5D Project Game</h3></div>
+    <p>A pixel art character walking around a 3D beach.</p>
+    <ul class="tags"><li>Unity</li><li>C#</li><li>Pixel art</li></ul>
+  </div>
+</a></div>
+</section>
+</main>
+<footer class="foot">© 2026 Matheus Rocha · <a href="https://www.linkedin.com/in/matheus-rocha-6361a6174/" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://github.com/liltheu" target="_blank" rel="noopener">GitHub</a></footer>
+<div class="player" id="player" aria-hidden="true">
+  <div class="player-box">
+    <div class="player-bar"><b>Bait</b><a id="player-full" href="#" target="_blank" rel="noopener">Open full screen ↗</a><button class="x" data-close aria-label="Close">×</button></div>
+    <div class="phone"><iframe id="player-frame" title="Game" allow="autoplay; fullscreen"></iframe></div>
+    <p class="player-hint">On your phone, open it full screen and add it to your home screen. It plays like an app.</p>
+  </div>
+</div>
+<script src="/main.js"></script>
+</body>
+</html>

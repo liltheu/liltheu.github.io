@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Programs · Matheus Rocha</title>
+<meta name="description" content="Apps and tools I built because I needed them in my own day to day.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://liltheu.github.io/programs/">
+<meta property="og:title" content="Programs · Matheus Rocha">
+<meta property="og:description" content="Apps and tools I built because I needed them in my own day to day.">
+<meta property="og:image" content="https://liltheu.github.io/assets/img/apps/iaclips-1.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://liltheu.github.io/programs/">
+<link rel="icon" href="/assets/img/pixel-anim.gif">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header class="nav">
+  <a class="brand" href="/">Matheus Rocha</a>
+  <nav><a href="/games/">Games</a><a href="/programs/" class=on>Programs</a><a href="/art/">Illustrations</a><a href="/about/">About</a><a href="/about/#contact" class="nav-cta">Contact</a></nav>
+</header>
+<main>
+<section class="page-head">
+  <p class="crumb"><a href="/">Home</a> / Programs</p>
+  <h1>Programs</h1>
+  <p class="lead">Apps and tools I built because I needed them in my own day to day.</p>
+  
+</section>
+<section class="group" id="ai">
+  <div class="group-head"><h2>With AI</h2><div class="legends"><span class="legend"><span class="ai ai-runs">Runs AI</span>AI inside the product</span><span class="legend"><span class="ai ai-built">Built with AI</span>AI-assisted development</span></div></div>
+  <div class="grid"><a class="card" href="/programs/ia-clips/" data-ai="runs">
+  <div class="card-media"><img src="/assets/img/apps/iaclips-1.png" alt=""></div>
+  <div class="card-body">
+    <div class="card-top"><h3>I.A Clips</h3><span class="ai ai-runs">Runs AI</span></div>
+    <p>Turns my Twitch lives into vertical clips with captions, ready to post.</p>
+    <ul class="tags"><li>Python</li><li>FastAPI</li><li>faster-whisper</li><li>FFmpeg</li></ul>
+  </div>
+</a><a class="card" href="/programs/isaac/" data-ai="runs">
+  <div class="card-media"><img src="/assets/img/apps/isaac-2.jpg" alt=""></div>
+  <div class="card-body">
+    <div class="card-top"><h3>ISAAC</h3><span class="ai ai-runs">Runs AI</span></div>
+    <p>Looks through my drives, finds junk, duplicates and huge files and helps me clean up.</p>
+    <ul class="tags"><li>Python</li><li>LM Studio</li><li>Local LLM</li><li>Web UI</li></ul>
+  </div>
+</a><a class="card" href="/programs/segunda-tela/" data-ai="built">
+  <div class="card-media"><img src="/assets/img/apps/segundatela-phone.jpg" alt=""></div>
+  <div class="card-body">
+    <div class="card-top"><h3>Segunda Tela</h3><span class="ai ai-built">Built with AI</span></div>
+    <p>An old Android tablet (or phone) as a second monitor for my PC, no app needed.</p>
+    <ul class="tags"><li>Python</li><li>aiohttp</li><li>WebSocket</li><li>DXGI</li></ul>
+  </div>
+</a><a class="card" href="/programs/ponte-spinning/" data-ai="built">
+  <div class="card-media"><img src="/assets/img/apps/ponte-1.jpg" alt=""></div>
+  <div class="card-body">
+    <div class="card-top"><h3>Ponte Spinning</h3><span class="ai ai-built">Built with AI</span></div>
+    <p>Makes my simple spin bike show up as a smart trainer in MyWhoosh.</p>
+    <ul class="tags"><li>Python</li><li>Bluetooth LE</li><li>FTMS</li><li>Web UI</li></ul>
+  </div>
+</a><a class="card" href="/programs/hq-cam/" data-ai="built">
+  <div class="card-media diagram"><div class="flow"><span>iPhone<small>4K 60fps · HEVC</small></span><i></i><span>Wi‑Fi or USB<small>up to 120 Mbps</small></span><i></i><span>PC<small>GPU decoding</small></span><i></i><span>Webcam<small>Zoom · Meet · OBS</small></span></div></div>
+  <div class="card-body">
+    <div class="card-top"><h3>HQ Cam</h3><span class="ai ai-built">Built with AI</span></div>
+    <p>My iPhone camera as a 4K webcam for the PC, over Wi‑Fi or cable.</p>
+    <ul class="tags"><li>Swift</li><li>VideoToolbox</li><li>Python</li><li>D3D11</li></ul>
+  </div>
+</a></div>
+</section>
+</main>
+<footer class="foot">© 2026 Matheus Rocha · <a href="https://www.linkedin.com/in/matheus-rocha-6361a6174/" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://github.com/liltheu" target="_blank" rel="noopener">GitHub</a></footer>
+<div class="player" id="player" aria-hidden="true">
+  <div class="player-box">
+    <div class="player-bar"><b>Bait</b><a id="player-full" href="#" target="_blank" rel="noopener">Open full screen ↗</a><button class="x" data-close aria-label="Close">×</button></div>
+    <div class="phone"><iframe id="player-frame" title="Game" allow="autoplay; fullscreen"></iframe></div>
+    <p class="player-hint">On your phone, open it full screen and add it to your home screen. It plays like an app.</p>
+  </div>
+</div>
+<script src="/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Segunda Tela · Matheus Rocha</title>
+<meta name="description" content="An old Android tablet (or phone) as a second monitor for my PC, no app needed.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://liltheu.github.io/programs/segunda-tela/">
+<meta property="og:title" content="Segunda Tela · Matheus Rocha">
+<meta property="og:description" content="An old Android tablet (or phone) as a second monitor for my PC, no app needed.">
+<meta property="og:image" content="https://liltheu.github.io/assets/img/apps/segundatela-phone.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://liltheu.github.io/programs/segunda-tela/">
+<link rel="icon" href="/assets/img/pixel-anim.gif">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header class="nav">
+  <a class="brand" href="/">Matheus Rocha</a>
+  <nav><a href="/games/">Games</a><a href="/programs/" class=on>Programs</a><a href="/art/">Illustrations</a><a href="/about/">About</a><a href="/about/#contact" class="nav-cta">Contact</a></nav>
+</header>
+<main>
+<article class="project">
+  <p class="crumb"><a href="/">Home</a> / <a href="/programs/">Programs</a> / Segunda Tela</p>
+  <h1>Segunda Tela</h1>
+  <p class="lead">An old Android tablet (or phone) as a second monitor for my PC, no app needed.<span class="muted"></span></p>
+  <ul class="tags big"><li>Python</li><li>aiohttp</li><li>WebSocket</li><li>DXGI</li><li>Windows</li></ul>
+  
+  <div class="p-media two"><img src="/assets/img/apps/segundatela-phone.jpg" alt=""><img src="/assets/img/apps/segundatela-1.jpg" alt=""></div>
+  <div class="p-cols">
+    <div class="p-text">
+<p>I had an old Galaxy Tab sitting in a drawer and wanted a second monitor. The apps that do this were paid, laggy or didn't support the tablet anymore. So I made my own, and the tablet doesn't even need an app. It just opens a page in the browser. Above it's running on my phone, showing my game.</p>
+<h3>How it works</h3>
+<ul>
+  <li>A virtual display driver makes Windows think there's a real second monitor connected.</li>
+  <li>The program captures that screen straight from the GPU, splits it into small blocks and only sends the parts that changed, as JPEG over a WebSocket.</li>
+  <li>The tablet draws those pieces in the browser, and your taps are sent back to the PC as mouse clicks.</li>
+  <li>It works over Wi‑Fi or USB cable. With the cable plugged in, a button in the panel opens the page on the tablet by itself.</li>
+</ul>
+<p>The control panel shows FPS and latency for each connected device and lets you choose between sharpness and smoothness, live, without reconnecting.</p>
+</div>
+    <aside class="ai-box ai-box-built"><span class="ai ai-built">Built with AI</span><p>Built pairing with AI assistants, especially for the low level parts: screen capture from the GPU, the virtual display driver setup and tuning the streaming.</p></aside>
+  </div>
+  <nav class="p-next"><a href="/programs/">← All programs</a><a href="/programs/ponte-spinning/">Next: Ponte Spinning →</a></nav>
+</article>
+</main>
+<footer class="foot">© 2026 Matheus Rocha · <a href="https://www.linkedin.com/in/matheus-rocha-6361a6174/" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://github.com/liltheu" target="_blank" rel="noopener">GitHub</a></footer>
+<div class="player" id="player" aria-hidden="true">
+  <div class="player-box">
+    <div class="player-bar"><b>Bait</b><a id="player-full" href="#" target="_blank" rel="noopener">Open full screen ↗</a><button class="x" data-close aria-label="Close">×</button></div>
+    <div class="phone"><iframe id="player-frame" title="Game" allow="autoplay; fullscreen"></iframe></div>
+    <p class="player-hint">On your phone, open it full screen and add it to your home screen. It plays like an app.</p>
+  </div>
+</div>
+<script src="/main.js"></script>
+</body>
+</html>

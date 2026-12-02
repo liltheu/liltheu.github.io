@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Project 01 · Matheus Rocha</title>
+<meta name="description" content="My current game: third person co-op on floating islands, with combos, air slams, skate and BMX.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://liltheu.github.io/games/project-01/">
+<meta property="og:title" content="Project 01 · Matheus Rocha">
+<meta property="og:description" content="My current game: third person co-op on floating islands, with combos, air slams, skate and BMX.">
+<meta property="og:image" content="https://liltheu.github.io/assets/img/projeto01-poster.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://liltheu.github.io/games/project-01/">
+<link rel="icon" href="/assets/img/pixel-anim.gif">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header class="nav">
+  <a class="brand" href="/">Matheus Rocha</a>
+  <nav><a href="/games/" class=on>Games</a><a href="/programs/">Programs</a><a href="/art/">Illustrations</a><a href="/about/">About</a><a href="/about/#contact" class="nav-cta">Contact</a></nav>
+</header>
+<main>
+<article class="project">
+  <p class="crumb"><a href="/">Home</a> / <a href="/games/">Games</a> / Project 01</p>
+  <h1>Project 01</h1>
+  <p class="lead">My current game: third person co-op on floating islands, with combos, air slams, skate and BMX.<span class="muted"> · In development</span></p>
+  <ul class="tags big"><li>Unity 6</li><li>C#</li><li>URP</li><li>Cinemachine</li><li>Input System</li></ul>
+  
+  <div class="p-media two"><video src="/assets/video/projeto01-trailer.mp4" poster="/assets/img/projeto01-poster.jpg" controls playsinline preload="metadata"></video><video data-src="/assets/video/projeto01-air.mp4" poster="/assets/img/projeto01-air.jpg" muted loop playsinline></video></div>
+  <div class="p-cols">
+    <div class="p-text">
+<p>This is the game I'm working on right now. It's the evolution of my low poly co-op idea: a cute third person game on floating islands, made to be played together on the same screen.</p>
+<h3>What's in so far</h3>
+<ul>
+  <li><b>Movement:</b> walk, run, jump and double jump, with coyote time and air control so it feels good on a gamepad.</li>
+  <li><b>Combat:</b> a three hit combo, a special move and an attack in the air that slams down and opens a neon pixel grid on the ground.</li>
+  <li><b>Item wheel:</b> hold a button, time slows down and you pick a weapon (katana, hammers, swords), a vehicle or some food to heal.</li>
+  <li><b>Skate and BMX:</b> you can spawn them anytime and ride around. The character's hands and feet stick to the board and the handlebar.</li>
+  <li><b>Local co-op:</b> each player has their own input and camera, so it splits the screen for up to four people.</li>
+</ul>
+<h3>Under the hood</h3>
+<p>Built with Unity 6 and URP. The orbit camera uses Cinemachine, controls go through the new Input System and every player reads their own device. Some parts are still placeholder, but the base already feels fun to play.</p>
+<p>The project also has automated playtests: scripts that enter play mode, press the buttons for you (jump, attack, ride the skate) and log what happened. The videos on this page were recorded that way, frame by frame.</p>
+</div>
+    <aside class="ai-box ai-box-built"><span class="ai ai-built">Built with AI</span><p>Gameplay systems, editor tools and automated playtests were written pairing with AI assistants. The trailer here was recorded by a script that plays the game by itself.</p></aside>
+  </div>
+  <nav class="p-next"><a href="/games/">← All games</a><a href="/games/low-poly-2/">Next: Low Poly Project Game 2 →</a></nav>
+</article>
+</main>
+<footer class="foot">© 2026 Matheus Rocha · <a href="https://www.linkedin.com/in/matheus-rocha-6361a6174/" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://github.com/liltheu" target="_blank" rel="noopener">GitHub</a></footer>
+<div class="player" id="player" aria-hidden="true">
+  <div class="player-box">
+    <div class="player-bar"><b>Bait</b><a id="player-full" href="#" target="_blank" rel="noopener">Open full screen ↗</a><button class="x" data-close aria-label="Close">×</button></div>
+    <div class="phone"><iframe id="player-frame" title="Game" allow="autoplay; fullscreen"></iframe></div>
+    <p class="player-hint">On your phone, open it full screen and add it to your home screen. It plays like an app.</p>
+  </div>
+</div>
+<script src="/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>I.A Clips · Matheus Rocha</title>
+<meta name="description" content="Turns my Twitch lives into vertical clips with captions, ready to post.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://liltheu.github.io/programs/ia-clips/">
+<meta property="og:title" content="I.A Clips · Matheus Rocha">
+<meta property="og:description" content="Turns my Twitch lives into vertical clips with captions, ready to post.">
+<meta property="og:image" content="https://liltheu.github.io/assets/img/apps/iaclips-1.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://liltheu.github.io/programs/ia-clips/">
+<link rel="icon" href="/assets/img/pixel-anim.gif">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header class="nav">
+  <a class="brand" href="/">Matheus Rocha</a>
+  <nav><a href="/games/">Games</a><a href="/programs/" class=on>Programs</a><a href="/art/">Illustrations</a><a href="/about/">About</a><a href="/about/#contact" class="nav-cta">Contact</a></nav>
+</header>
+<main>
+<article class="project">
+  <p class="crumb"><a href="/">Home</a> / <a href="/programs/">Programs</a> / I.A Clips</p>
+  <h1>I.A Clips</h1>
+  <p class="lead">Turns my Twitch lives into vertical clips with captions, ready to post.<span class="muted"></span></p>
+  <ul class="tags big"><li>Python</li><li>FastAPI</li><li>faster-whisper</li><li>FFmpeg</li><li>Qwen3 14B</li></ul>
+  
+  <div class="p-media side"><img src="/assets/img/apps/iaclips-1.png" alt=""><video src="/assets/video/iaclips-corte.mp4" controls playsinline preload="metadata" class="vertical"></video></div>
+  <div class="p-cols">
+    <div class="p-text">
+<p>I stream on Twitch and cutting clips by hand takes forever. So I built a program that does it for me. You give it a link and it gives you vertical clips with captions ready for TikTok, Reels and Shorts.</p>
+<h3>How it works</h3>
+<ol>
+  <li>Paste a Twitch VOD, a YouTube video, a file from the PC, or point it to a live that's happening right now.</li>
+  <li>It downloads the video and transcribes everything with Whisper, running on my own GPU.</li>
+  <li>It measures how excited my voice gets over time. Laughing and yelling usually mean a good moment.</li>
+  <li>A language model running locally reads the transcript together with those voice peaks and picks the best moments, with a title for each one.</li>
+  <li>FFmpeg cuts and rebuilds each clip in 9:16, with the facecam on top, the game below, animated captions and my channel name.</li>
+</ol>
+<p>Live mode cuts the stream in parts while I'm still playing, so the clips are ready when I end the live. I can adjust the start and end of each clip, change the layout and open them on my phone with a QR code to post right away. If the model is offline, it falls back to the voice peaks alone.</p>
+<p class="note">The vertical video above is a real clip it made from one of my lives.</p>
+</div>
+    <aside class="ai-box ai-box-runs"><span class="ai ai-runs">Runs AI</span><p>Whisper (large-v3-turbo) transcribes the video on my GPU, and a language model running locally (Qwen3 14B) reads the transcript and picks the best moments. No cloud API, everything runs on my PC.</p></aside>
+  </div>
+  <nav class="p-next"><a href="/programs/">← All programs</a><a href="/programs/isaac/">Next: ISAAC →</a></nav>
+</article>
+</main>
+<footer class="foot">© 2026 Matheus Rocha · <a href="https://www.linkedin.com/in/matheus-rocha-6361a6174/" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://github.com/liltheu" target="_blank" rel="noopener">GitHub</a></footer>
+<div class="player" id="player" aria-hidden="true">
+  <div class="player-box">
+    <div class="player-bar"><b>Bait</b><a id="player-full" href="#" target="_blank" rel="noopener">Open full screen ↗</a><button class="x" data-close aria-label="Close">×</button></div>
+    <div class="phone"><iframe id="player-frame" title="Game" allow="autoplay; fullscreen"></iframe></div>
+    <p class="player-hint">On your phone, open it full screen and add it to your home screen. It plays like an app.</p>
+  </div>
+</div>
+<script src="/main.js"></script>
+</body>
+</html>

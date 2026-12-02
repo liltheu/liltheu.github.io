@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bait · Matheus Rocha</title>
+<meta name="description" content="A cozy fishing game for phones. You can play it right here.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://liltheu.github.io/games/bait/">
+<meta property="og:title" content="Bait · Matheus Rocha">
+<meta property="og:description" content="A cozy fishing game for phones. You can play it right here.">
+<meta property="og:image" content="https://liltheu.github.io/assets/img/bait-poster.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://liltheu.github.io/games/bait/">
+<link rel="icon" href="/assets/img/pixel-anim.gif">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header class="nav">
+  <a class="brand" href="/">Matheus Rocha</a>
+  <nav><a href="/games/" class=on>Games</a><a href="/programs/">Programs</a><a href="/art/">Illustrations</a><a href="/about/">About</a><a href="/about/#contact" class="nav-cta">Contact</a></nav>
+</header>
+<main>
+<article class="project">
+  <p class="crumb"><a href="/">Home</a> / <a href="/games/">Games</a> / Bait</p>
+  <h1>Bait</h1>
+  <p class="lead">A cozy fishing game for phones. You can play it right here.<span class="muted"> · Playable</span></p>
+  <ul class="tags big"><li>HTML5 Canvas</li><li>JavaScript</li><li>Capacitor</li><li>Android</li></ul>
+  <div class="actions"><button class="btn primary" data-play="https://liltheu.github.io/bait_web/">▶ Play Bait</button><a class="btn" href="https://liltheu.github.io/bait_web/" target="_blank" rel="noopener">Open in a new tab ↗</a></div>
+  <div class="p-media single-vertical"><img src="/assets/img/bait-poster.jpg" alt="" class="vertical"></div>
+  <div class="p-cols">
+    <div class="p-text">
+<p>Bait is a casual fishing game made for phones. I wanted something relaxing to play in short sessions, with that warm hand painted look of cozy mobile games.</p>
+<h3>How it plays</h3>
+<ul>
+  <li>You start on <b>Rio Sereno</b>, where Vô Tião, the oldest fisherman on the river, teaches you the basics.</li>
+  <li>Cast the line, wait for the bite and win a short minigame to bring the fish in. Every fish has a size, a rarity and a value.</li>
+  <li>Sell what you catch or keep it in your backpack to complete the collection. Missions, a rune puzzle and a shop give you new rods and more places on the map.</li>
+  <li>There's a day and night cycle, ambient sound and music, and you can hide the whole HUD to just watch the river.</li>
+</ul>
+<h3>How it's built</h3>
+<p>The whole game runs on an HTML5 canvas in plain JavaScript, no engine. The same code becomes an Android app through Capacitor, and every push to the repo builds a new APK automatically with GitHub Actions. On the web it works offline as a PWA, so on an iPhone you can add it to the home screen and it opens like a real app.</p>
+</div>
+    <aside class="ai-box ai-box-built"><span class="ai ai-built">Built with AI</span><p>I designed the game, the art direction and the progression, and paired with AI coding assistants to write and debug the game code much faster than I could alone.</p></aside>
+  </div>
+  <nav class="p-next"><a href="/games/">← All games</a><a href="/games/project-01/">Next: Project 01 →</a></nav>
+</article>
+</main>
+<footer class="foot">© 2026 Matheus Rocha · <a href="https://www.linkedin.com/in/matheus-rocha-6361a6174/" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://github.com/liltheu" target="_blank" rel="noopener">GitHub</a></footer>
+<div class="player" id="player" aria-hidden="true">
+  <div class="player-box">
+    <div class="player-bar"><b>Bait</b><a id="player-full" href="#" target="_blank" rel="noopener">Open full screen ↗</a><button class="x" data-close aria-label="Close">×</button></div>
+    <div class="phone"><iframe id="player-frame" title="Game" allow="autoplay; fullscreen"></iframe></div>
+    <p class="player-hint">On your phone, open it full screen and add it to your home screen. It plays like an app.</p>
+  </div>
+</div>
+<script src="/main.js"></script>
+</body>
+</html>

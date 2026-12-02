@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Customization Player Project · Matheus Rocha</title>
+<meta name="description" content="Character customization with swappable outfits and colors. All sprites drawn by me.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://liltheu.github.io/games/player-customization/">
+<meta property="og:title" content="Customization Player Project · Matheus Rocha">
+<meta property="og:description" content="Character customization with swappable outfits and colors. All sprites drawn by me.">
+<meta property="og:image" content="https://liltheu.github.io/assets/img/poster-player-customization.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://liltheu.github.io/games/player-customization/">
+<link rel="icon" href="/assets/img/pixel-anim.gif">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header class="nav">
+  <a class="brand" href="/">Matheus Rocha</a>
+  <nav><a href="/games/" class=on>Games</a><a href="/programs/">Programs</a><a href="/art/">Illustrations</a><a href="/about/">About</a><a href="/about/#contact" class="nav-cta">Contact</a></nav>
+</header>
+<main>
+<article class="project">
+  <p class="crumb"><a href="/">Home</a> / <a href="/games/">Games</a> / Customization Player Project</p>
+  <h1>Customization Player Project</h1>
+  <p class="lead">Character customization with swappable outfits and colors. All sprites drawn by me.<span class="muted"></span></p>
+  <ul class="tags big"><li>Unity</li><li>C#</li><li>Pixel art</li></ul>
+  
+  <div class="p-media "><video data-src="/assets/video/player-customization.mp4" poster="/assets/img/poster-player-customization.jpg" muted loop playsinline></video></div>
+  <div class="p-cols">
+    <div class="p-text">
+<p>This started as a project with other developers. The idea was a Scott Pilgrim style game, but co-op. Each of us was supposed to take care of some mechanics, but nobody actually built anything, so I made these assets (yes, I drew the character sprites) and the character customization screen.</p>
+<p>That's what's left of it. I loved how the art came out though, so it's still an open project.</p>
+</div>
+    
+  </div>
+  <nav class="p-next"><a href="/games/">← All games</a><a href="/games/low-poly/">Next: Low Poly Project Game →</a></nav>
+</article>
+</main>
+<footer class="foot">© 2026 Matheus Rocha · <a href="https://www.linkedin.com/in/matheus-rocha-6361a6174/" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://github.com/liltheu" target="_blank" rel="noopener">GitHub</a></footer>
+<div class="player" id="player" aria-hidden="true">
+  <div class="player-box">
+    <div class="player-bar"><b>Bait</b><a id="player-full" href="#" target="_blank" rel="noopener">Open full screen ↗</a><button class="x" data-close aria-label="Close">×</button></div>
+    <div class="phone"><iframe id="player-frame" title="Game" allow="autoplay; fullscreen"></iframe></div>
+    <p class="player-hint">On your phone, open it full screen and add it to your home screen. It plays like an app.</p>
+  </div>
+</div>
+<script src="/main.js"></script>
+</body>
+</html>
