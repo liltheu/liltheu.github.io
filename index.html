@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Matheus Rocha · Game Developer & Illustrator</title>
+<meta name="description" content="Games, characters and small tools by Matheus Rocha. Unity, C#, pixel art and a few apps I built for myself.">
+<meta property="og:title" content="Matheus Rocha · Game Developer & Illustrator">
+<meta property="og:description" content="Games, characters and small tools. Unity, C#, pixel art.">
+<meta property="og:image" content="assets/img/projeto01-poster.jpg">
+<link rel="icon" href="assets/img/pixel-anim.gif">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="nav">
+  <a class="brand" href="#top">Matheus Rocha</a>
+  <nav>
+    <a href="#games">Games</a>
+    <a href="#lab">Lab</a>
+    <a href="#art">Illustrations</a>
+    <a href="#about">About</a>
+    <a href="#contact" class="nav-cta">Contact</a>
+  </nav>
+</header>
+
+<main id="top">
+
+<section class="hero">
+  <p class="eyebrow">Game developer &amp; illustrator</p>
+  <h1>Matheus Rocha</h1>
+  <p class="lead">I build games, characters and worlds in Unity and bring them to life with illustration and pixel art. Every now and then I also build little apps for my own day to day, some of them are down here too.</p>
+  <div class="hero-actions">
+    <a class="btn primary" href="#games">View projects</a>
+    <a class="btn" href="#lab">Play Bait</a>
+  </div>
+  <div class="hero-reel">
+    <video src="assets/video/projeto01-loop.mp4" poster="assets/img/projeto01-poster.jpg" autoplay muted loop playsinline></video>
+    <span class="reel-tag">Project 01 · in development</span>
+  </div>
+</section>
+
+<!-- ============ GAMES ============ -->
+<section id="games" class="section">
+  <div class="section-head">
+    <h2>Games</h2>
+    <p>Playable worlds, expressive characters and experiments built in Unity.</p>
+  </div>
+  <div class="grid">
+    <article class="card" data-open="lowpoly2">
+      <div class="card-media"><video data-src="assets/video/low-poly-coop.mp4" poster="assets/img/poster-low-poly-coop.jpg" muted loop playsinline></video></div>
+      <div class="card-body"><h3>Low Poly Project Game 2</h3><p>Low poly island adventure with a stylized ocean and exploration.</p><ul class="tags"><li>Unity</li><li>C#</li></ul></div>
+    </article>
+    <article class="card" data-open="custom">
+      <div class="card-media"><video data-src="assets/video/player-customization.mp4" poster="assets/img/poster-player-customization.jpg" muted loop playsinline></video></div>
+      <div class="card-body"><h3>Customization Player Project</h3><p>Character customization with swappable outfits and colors. All sprites drawn by me.</p><ul class="tags"><li>Unity</li><li>C#</li><li>Pixel art</li></ul></div>
+    </article>
+    <article class="card" data-open="lowpoly">
+      <div class="card-media"><video data-src="assets/video/low-poly-game.mp4" poster="assets/img/poster-low-poly-game.jpg" muted loop playsinline></video></div>
+      <div class="card-body"><h3>Low Poly Project Game</h3><p>A survival scene with a campfire and night atmosphere, made as a speed challenge.</p><ul class="tags"><li>Unity</li><li>C#</li></ul></div>
+    </article>
+    <article class="card" data-open="25d">
+      <div class="card-media"><video data-src="assets/video/2-5d-game.mp4" poster="assets/img/poster-2-5d-game.jpg" muted loop playsinline></video></div>
+      <div class="card-body"><h3>2.5D Project Game</h3><p>A pixel art character walking around a 3D beach.</p><ul class="tags"><li>Unity</li><li>C#</li><li>Pixel art</li></ul></div>
+    </article>
+  </div>
+</section>
+
+<!-- ============ LAB (AI) ============ -->
+<section id="lab" class="section lab">
+  <div class="section-head">
+    <h2>Lab <span class="pill">made with AI</span></h2>
+    <p>This is where I put the stuff I built working side by side with AI tools. I came up with the ideas, the design and how everything should feel, and used AI to go from idea to something working a lot faster. Most of these started because I needed them myself.</p>
+  </div>
+
+  <div class="feature" data-open="bait">
+    <div class="feature-phone">
+      <img src="assets/img/bait-poster.jpg" alt="Bait gameplay screen with a river and waterfall">
+    </div>
+    <div class="feature-text">
+      <span class="kicker">Mobile game · playable here</span>
+      <h3>Bait</h3>
+      <p>A cozy fishing game for phones. You cast your line on Rio Sereno, talk to Vô Tião, the oldest fisherman around, catch fish to fill your collection and upgrade your rod. Runs in the browser and on Android.</p>
+      <ul class="tags"><li>HTML5 Canvas</li><li>JavaScript</li><li>Capacitor</li><li>Android</li></ul>
+      <div class="hero-actions">
+        <button class="btn primary" data-play>▶ Play now</button>
+        <button class="btn" data-open="bait">How it works</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="feature reverse" data-open="p01">
+    <div class="feature-video">
+      <video data-src="assets/video/projeto01-trailer.mp4" poster="assets/img/projeto01-poster.jpg" muted loop playsinline></video>
+    </div>
+    <div class="feature-text">
+      <span class="kicker">Unity 6 · in development</span>
+      <h3>Project 01</h3>
+      <p>My current game. A cute third person co-op where you run, double jump, fight with silly weapons and ride a skate or a BMX around floating islands. Local split screen for up to four friends.</p>
+      <ul class="tags"><li>Unity 6</li><li>C#</li><li>URP</li><li>Cinemachine</li></ul>
+      <div class="hero-actions"><button class="btn primary" data-open="p01">Watch &amp; read more</button></div>
+    </div>
+  </div>
+
+  <h3 class="sub">Apps &amp; tools</h3>
+  <div class="grid apps">
+    <article class="card" data-open="iaclips">
+      <div class="card-media"><img src="assets/img/apps/iaclips-1.png" alt="I.A Clips main screen"></div>
+      <div class="card-body"><h3>I.A Clips</h3><p>Turns my Twitch lives into vertical clips with captions, ready to post.</p><ul class="tags"><li>Python</li><li>Whisper</li><li>FFmpeg</li><li>Local LLM</li></ul></div>
+    </article>
+    <article class="card" data-open="isaac">
+      <div class="card-media"><img src="assets/img/apps/isaac-2.jpg" alt="ISAAC folder analysis"></div>
+      <div class="card-body"><h3>ISAAC</h3><p>Looks at my drives, finds junk, duplicates and huge files and helps me clean up.</p><ul class="tags"><li>Python</li><li>LM Studio</li><li>Web UI</li></ul></div>
+    </article>
+    <article class="card" data-open="tela">
+      <div class="card-media"><img src="assets/img/apps/segundatela-1.jpg" alt="Segunda Tela control panel"></div>
+      <div class="card-body"><h3>Segunda Tela</h3><p>An old Android tablet as a second monitor for my PC, no app needed.</p><ul class="tags"><li>Python</li><li>WebSocket</li><li>Windows API</li></ul></div>
+    </article>
+    <article class="card" data-open="ponte">
+      <div class="card-media"><img src="assets/img/apps/ponte-1.jpg" alt="Ponte Spinning dashboard"></div>
+      <div class="card-body"><h3>Ponte Spinning</h3><p>Makes my cheap spin bike show up as a smart trainer in MyWhoosh.</p><ul class="tags"><li>Python</li><li>Bluetooth LE</li><li>FTMS</li></ul></div>
+    </article>
+    <article class="card" data-open="hqcam">
+      <div class="card-media diagram-thumb" id="hqcam-thumb">
+        <div class="flow mini"><span>iPhone</span><i></i><span>Wi‑Fi</span><i></i><span>PC</span><i></i><span>Webcam</span></div>
+      </div>
+      <div class="card-body"><h3>HQ Cam</h3><p>My iPhone camera as a 4K webcam for the PC, over Wi‑Fi or cable.</p><ul class="tags"><li>Swift</li><li>Python</li><li>H.264 / HEVC</li></ul></div>
+    </article>
+  </div>
+</section>
+
+<!-- ============ ART ============ -->
+<section id="art" class="section">
+  <div class="section-head">
+    <h2>Illustrations &amp; Pixel Art</h2>
+    <p>Characters, visual stories and small worlds, one pixel at a time.</p>
+  </div>
+  <div class="art-grid">
+    <figure class="art tall"><img src="assets/img/pixel-art.png" alt="Pixel art goblin character" class="pixel"></figure>
+    <figure class="art"><video data-src="assets/video/illustration-1.mp4" poster="assets/img/poster-illustration-1.jpg" muted loop playsinline></video></figure>
+    <figure class="art"><img src="assets/img/pixel-anim.gif" alt="Animated pixel art" class="pixel"></figure>
+    <figure class="art wide"><video data-src="assets/video/illustration-2.mp4" poster="assets/img/poster-illustration-2.jpg" muted loop playsinline></video></figure>
+    <figure class="art wide" data-open="speed"><video data-src="assets/video/speed-draw.mp4" poster="assets/img/poster-speed-draw.jpg" muted loop playsinline></video><figcaption>Speed draw</figcaption></figure>
+  </div>
+</section>
+
+<!-- ============ ABOUT ============ -->
+<section id="about" class="section about">
+  <div class="about-photo"><img src="assets/img/about.png" alt="Matheus Rocha"></div>
+  <div class="about-text">
+    <h2>I'm Matheus Rocha</h2>
+    <p>I'm a full stack developer with experience building websites, software, games and automation tools. Alongside programming I have a strong background in design and visual creation: illustration, flyers, image editing, 3D architecture and UI/UX.</p>
+    <p>That mix lets me look at a project both as a developer and as a designer.</p>
+    <div class="stats">
+      <div><b>4+</b><span>years in game development</span></div>
+      <div><b>200+</b><span>games made for an educational games company</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section id="contact" class="section contact">
+  <h2>Let's build something together</h2>
+  <p>Have a game, a character or a world in mind? Let's talk.</p>
+  <div class="hero-actions center">
+    <a class="btn primary" href="https://www.linkedin.com/in/matheus-rocha-6361a6174/" target="_blank" rel="noopener">LinkedIn</a>
+    <a class="btn" href="https://drive.google.com/uc?export=download&amp;id=1OzbgZKah6yYrmLvN4oDT7feVaOxeqaI1" target="_blank" rel="noopener">Download my CV</a>
+    <a class="btn" href="https://github.com/liltheu" target="_blank" rel="noopener">GitHub</a>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">© 2026 Matheus Rocha</footer>
+
+<!-- modal -->
+<div class="modal" id="modal" aria-hidden="true">
+  <div class="modal-box" role="dialog" aria-modal="true">
+    <button class="modal-x" aria-label="Close">×</button>
+    <div class="modal-content" id="modal-content"></div>
+  </div>
+</div>
+
+<!-- game player -->
+<div class="player" id="player" aria-hidden="true">
+  <div class="player-box">
+    <div class="player-bar">
+      <b>Bait</b>
+      <a href="https://liltheu.github.io/bait_web/" target="_blank" rel="noopener">Open full screen ↗</a>
+      <button class="modal-x" data-close-player aria-label="Close">×</button>
+    </div>
+    <div class="phone"><iframe id="bait-frame" title="Bait" allow="autoplay; fullscreen; vibrate"></iframe></div>
+    <p class="player-hint">Tip: on your phone, open it full screen and add it to your home screen. It plays like an app.</p>
+  </div>
+</div>
+
+<script src="projects.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
